@@ -48,11 +48,4 @@ host, and third-party constraints.
 4. Say what will be measured again after the work and what success means.
 5. Keep a rollback/backup plan for production changes.
 
-## Need a white-label baseline without doing the runs yourself?
-
-Weio's [Speed audit pack](https://weio.ai/services/speed-audit-pack.html?utm_source=github&utm_medium=readme&utm_campaign=agency-speed-audit-checklist)
-returns Lighthouse reports, screenshots and an evidence-based fix list for up to
-10 public sites. It is a measurement product, not a guaranteed fix; agencies
-can request white-label reports at no extra charge.
-
 Maintained by [Weio, Inc.](https://weio.ai/?utm_source=github&utm_medium=readme&utm_campaign=agency-speed-audit-checklist).
