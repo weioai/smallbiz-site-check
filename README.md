@@ -2,7 +2,7 @@
 
 The 30-line website check behind [We fetched 27,741 small-business websites in one California county. 18% still have no mobile layout.](https://dev.to/weio/we-fetched-27741-small-business-websites-in-one-california-county-18-still-have-no-mobile-layout-2alg)
 
-One plain HTTP fetch per domain, standard library only, no JavaScript. It records whether the site answers, whether https works, whether there is a certificate error, whether a `viewport` meta tag exists, what built the site, the footer copyright year, and any email addresses on the page.
+One plain HTTP fetch per domain (a second one over http if https fails), standard library only, no JavaScript. It records whether the site answers, whether https works, whether there is a certificate error, whether a `viewport` meta tag exists, what built the site, the footer copyright year, and up to four `mailto:` email addresses on the page.
 
 ```
 python3 sitecheck.py example.com other.org
@@ -31,7 +31,7 @@ Example summary output:
 
 ## Being polite
 
-12 parallel fetches, one request per domain, a 15 second timeout, a normal browser user agent. Do not hammer a single host. Respect robots and terms where you scan; this is a one-time reachability check, not a crawler.
+12 parallel fetches, one or two requests per domain, a 15 second timeout, a normal browser user agent. Do not hammer a single host. Respect robots and terms where you scan; this is a one-time reachability check, not a crawler.
 
 ## About
 
